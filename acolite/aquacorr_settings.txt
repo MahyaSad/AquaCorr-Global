@@ -1,0 +1,36 @@
+## ACOLITE settings of AquaCorr-Global. The same for Landsat 5, 7, 8, 9 and Sentinel-2A, 2B.
+## ACOLITE, generic distribution, commit 99f332c (2025-05-08): https://github.com/acolite/acolite
+## inputfile and output are added by scripts/05_run_acolite.py. Settings that are not listed keep the ACOLITE default of each sensor.
+
+## atmospheric correction: Dark Spectrum Fitting
+atmospheric_correction=True
+atmospheric_correction_method=dark_spectrum
+luts=ACOLITE-LUT-202110-MOD1,ACOLITE-LUT-202110-MOD2
+dsf_model_selection=min_drmsd
+
+## aerosol estimated in tiles of 6 x 6 km. The tile size in pixels is the ACOLITE default of each sensor:
+## 200 x 200 at 30 m for Landsat and 600 x 600 at 10 m for Sentinel-2
+dsf_aot_estimate=tiled
+dsf_tile_smoothing=True
+
+## dark spectrum: intercept of a line through the 200 darkest pixels of each band
+dsf_spectrum_option=intercept
+dsf_intercept_pixels=200
+
+## ozone, water vapour, surface pressure and wind speed from hourly GMAO MERRA-2 fields
+ancillary_data=True
+ancillary_type=GMAO_MERRA2_MET
+gas_transmittance=True
+dem_pressure=False
+
+## no residual sun-glint correction and no adjacency correction
+dsf_residual_glint_correction=False
+adjacency_correction=False
+
+## output: surface reflectance (rhos) at 10 m for Sentinel-2 and 30 m for Landsat, and the Landsat brightness temperature
+s2_target_res=10
+output_bt=True
+l2w_parameters=None
+l1r_delete_netcdf=True
+rgb_rhot=False
+rgb_rhos=False

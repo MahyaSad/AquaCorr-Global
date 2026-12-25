@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: If you use this code or the dataset, please cite the paper and the dataset.
+title: "AquaCorr-Global: code"
+type: software
+license: MIT
+repository-code: https://github.com/MahyaSad/AquaCorr-Global
+authors:
+  - {family-names: Hashemi, given-names: Mahya G. Z., affiliation: "NASA Goddard Space Flight Center; Science Systems and Applications, Inc."}
+  - {family-names: Bolten, given-names: John D., affiliation: NASA Goddard Space Flight Center}
+  - {family-names: Kumar, given-names: Sujay V., affiliation: NASA Goddard Space Flight Center}
+  - {family-names: Seegers, given-names: Bridget N., affiliation: NASA Goddard Space Flight Center}
+preferred-citation:
+  type: article
+  title: "AquaCorr-Global: A Multi-Sensor, Multi-Decadal Water Quality Matchup Dataset for Inland and Coastal Waters"
+  journal: Water Resources Research
+  status: submitted
+  year: 2026
+  authors:
+    - {family-names: Hashemi, given-names: Mahya G. Z.}
+    - {family-names: Bolten, given-names: John D.}
+    - {family-names: Kumar, given-names: Sujay V.}
+    - {family-names: Seegers, given-names: Bridget N.}
+references:
+  - type: data
+    title: AquaCorr-Global
+    doi: 10.5281/zenodo.21927415
+    authors:
+      - {family-names: Hashemi, given-names: Mahya G. Z.}

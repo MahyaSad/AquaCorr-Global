@@ -1,0 +1,27 @@
+# Copy this file to config.yml and set your own folders. config.yml is not tracked by git.
+
+work: /path/to/work                 # all results go here; the full record needs many terabytes
+acolite: /path/to/acolite           # folder with launch_acolite.py
+
+insitu:                             # see docs/input_data.md
+  aquamatch:
+    Chla: /path/to/chla_harmonized_final.csv
+    SDD: /path/to/sdd_harmonized_final.csv
+  chemlotus:
+    Chla: /path/to/ChemLotUSDataTableChla.csv
+    TSS_Turbidity: /path/to/ChemLotUSDataTableTSSTu.csv
+    TOC: /path/to/ChemLotUSDataTableTOC.csv
+  aquasat_v1: /path/to/sr_wq_rs_join.csv
+  seabass: /path/to/seabass_chla.csv
+  gloria: /path/to/gloria_long.csv
+  caravan_qual: /path/to/caravan_qual_non_us.csv
+
+earth_engine:
+  project: your-earth-engine-project
+  asset: projects/your-earth-engine-project/assets/site_dates
+  drive_folder: aquacorr
+
+validation:
+  gloria_metadata: /path/to/GLORIA_meta_and_lab.csv
+  gloria_rrs: /path/to/GLORIA_Rrs.csv
+  land_reflectance: /path/to/gloria_land

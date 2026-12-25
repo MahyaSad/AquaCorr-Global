@@ -1,0 +1,10 @@
+numpy
+pandas>=2.0
+pyarrow
+netCDF4
+pyyaml
+requests
+geopandas>=1.0
+zarr>=3.0
+earthengine-api
+matplotlib
